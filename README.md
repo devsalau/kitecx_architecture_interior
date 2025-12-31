@@ -1,0 +1,2 @@
+# kitecx_architecture_interior
+kitecx_architecture_interior
